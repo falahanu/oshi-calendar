@@ -1,7 +1,7 @@
 {
-  "lastUpdate": "2026-11-29T04:35:09.045Z",
-  "from": "2025-11-29",
-  "to": "2027-11-29",
+  "lastUpdate": "2026-12-01T01:56:13.870Z",
+  "from": "2025-12-01",
+  "to": "2027-12-01",
   "events": [
     {
       "id": 23,
@@ -8820,7 +8820,7 @@
       "place": "GINZA ART BOX7",
       "performers": "ヤーレンズ・今夜も星が綺麗・グリーンランプ・無尽蔵 他出演者追加予定",
       "url": "https://tiget.net/events/531754",
-      "status": "予定",
+      "status": "終了",
       "source": "TIGET",
       "detail": "11:30開場/11:50開演",
       "management": "手動",
@@ -8843,7 +8843,7 @@
       "place": "方南会館",
       "performers": "おミルク/からし蓮根/金魚番長/今夜も星が綺麗/さすらいラビー/ストレッチーズ/ネコニスズ/ひつじねいり/まんじゅう大帝国/ヤーレンズ/レシートズ/他",
       "url": "https://tiget.net/events/530582",
-      "status": "予定",
+      "status": "終了",
       "source": "TIGET",
       "detail": "開場 19:00 開演 19:30 終演予定 21:00 ( 90分公演 )",
       "management": "手動",
@@ -8866,7 +8866,7 @@
       "place": "ラスタ池袋",
       "performers": "ヤーレンズ他",
       "url": "",
-      "status": "予定",
+      "status": "終了",
       "source": "X",
       "detail": "1899-12-30T07:50:00.000Z",
       "management": "手動",
@@ -8889,7 +8889,7 @@
       "place": "新宿Fu- (東京都)",
       "performers": "ヤーレンズ/たまゆら学園/らくちんペクチン/偽ビートルズ",
       "url": "https://livepocket.jp/e/4f54s",
-      "status": "開催予定",
+      "status": "終了",
       "source": "Livepocket",
       "detail": "整理番号付き自由席2500円",
       "management": "手動",
@@ -8912,7 +8912,7 @@
       "place": "ABCラジオ",
       "performers": "ヤーレンズ",
       "url": "https://radiko.jp/r_seasons/42603",
-      "status": "予定",
+      "status": "終了",
       "source": "Radiko、Youtubeもあり",
       "detail": "21:15～23:30",
       "management": "自動",
@@ -8935,7 +8935,7 @@
       "place": "中野の劇場サッチー(東京都)",
       "performers": "鬼塚ムソウ / うえしえがしら / さすらいラビー / 十九人 / ストレッチーズ / ちゃんぴおんず / 生ハムバジルチーズ / バリカタ友情飯 / ふゆう空間 / ヤーレンズ / ラパルフェ",
       "url": "https://tiget.net/events/539146",
-      "status": "開催予定",
+      "status": "終了",
       "source": "TIGET",
       "detail": "開場 22:05 / 開演 22:15",
       "management": "手動",
@@ -8958,7 +8958,7 @@
       "place": "日本テレビ",
       "performers": "ヤーレンズ",
       "url": "",
-      "status": "予定",
+      "status": "終了",
       "source": "公式",
       "detail": "11:55～13:55",
       "management": "手動",
@@ -8981,7 +8981,7 @@
       "place": "浅草 東洋館",
       "performers": "無尽蔵、ヤーレンズ、TCクラクション、ひつじねいり、めぞん、マリーマリー",
       "url": "https://livepocket.jp/e/z2nvo",
-      "status": "予定",
+      "status": "終了",
       "source": "Livepocket",
       "detail": "19時半開演(19時開場)20時30分終演予定",
       "management": "手動",
@@ -9004,7 +9004,7 @@
       "place": "J-WAVE",
       "performers": "新井和輝（King Gnu）、ヤーレンズ",
       "url": "https://www.kdashstage.jp/news/legacy-kdashstage-112/",
-      "status": "予定",
+      "status": "終了",
       "source": "公式",
       "detail": "",
       "management": "手動",
@@ -9027,7 +9027,7 @@
       "place": "TBSラジオ",
       "performers": "ヤーレンズ",
       "url": "https://www.youtube.com/playlist?list=PLJjnyXnmK57ZLKpwc6LarZYbAFTGpFguq",
-      "status": "予定",
+      "status": "終了",
       "source": "Youtubeあり",
       "detail": "隔週木曜日8:30～11:00",
       "management": "手動",
@@ -9050,7 +9050,7 @@
       "place": "ラスタ池袋",
       "performers": "ヤーレンズ他",
       "url": "",
-      "status": "予定",
+      "status": "終了",
       "source": "X",
       "detail": "600円",
       "management": "手動",
@@ -9073,7 +9073,7 @@
       "place": "テレビ東京",
       "performers": "ヤーレンズ、真空ジェシカ",
       "url": "https://tver.jp/series/sryhlrcydxb",
-      "status": "予定",
+      "status": "終了",
       "source": "Tverあり",
       "detail": "25:30～26:00",
       "management": "手動",
@@ -9096,7 +9096,7 @@
       "place": "[東京] ルミネtheよしもと",
       "performers": "ヤーレンズ、他多数",
       "url": "https://ticket.fany.lol/reception/74266/58814",
-      "status": "開催予定",
+      "status": "終了",
       "source": "FANY",
       "detail": "配信もあるよ",
       "management": "手動",
@@ -9119,7 +9119,7 @@
       "place": "Podcast",
       "performers": "ヤーレンズ",
       "url": "https://open.spotify.com/show/11ahQvh5b9pEdxBgBDpDWX",
-      "status": "予定",
+      "status": "終了",
       "source": "spotify",
       "detail": "配信",
       "management": "手動",
@@ -9142,7 +9142,7 @@
       "place": "ラプラスホール (鹿児島県)",
       "performers": "トム・ブラウン、クロコップ、ヤーレンズ、サツマカワRPG",
       "url": "https://livepocket.jp/e/xyzj7",
-      "status": "開催予定",
+      "status": "終了",
       "source": "Livepocket",
       "detail": "12:00開場/12:30開演/14:15終演予定",
       "management": "手動",
@@ -9165,7 +9165,7 @@
       "place": "ラプラスホール (鹿児島県)",
       "performers": "トム・ブラウン、クロコップ、ヤーレンズ、サツマカワRPG",
       "url": "https://livepocket.jp/e/78jaj",
-      "status": "開催予定",
+      "status": "終了",
       "source": "Livepocket",
       "detail": "15:00開場/15:30開演/17:15終演予定",
       "management": "手動",
@@ -9188,7 +9188,7 @@
       "place": "愛知学院大学 名城公園キャンパス 明倫ステージ",
       "performers": "ヤーレンズ ",
       "url": "",
-      "status": "予定",
+      "status": "終了",
       "source": "Instagram",
       "detail": "整理券配布について9:30よりキャッスルホール2階にて整理券を配布",
       "management": "手動",
@@ -9211,7 +9211,7 @@
       "place": "新宿永谷ホール(新宿Fu-)(東京都)",
       "performers": "デッサンズ / バベコンブ / 日本クレール / オッパショ石 / 凛凛パーカー / 高田柾希 / タワー / ギャノン / 江戸川ジャンクジャンク / GHOST / ギュインギュイン / 上下する / 金の国 / ヤーレンズ / 相性はいいよね",
       "url": "https://tiget.net/events/531620",
-      "status": "開催予定",
+      "status": "終了",
       "source": "TIGET",
       "detail": "開場 12:00 / 開演 12:15",
       "management": "手動",
@@ -9234,7 +9234,7 @@
       "place": "ハイジアV-1(東京都)",
       "performers": "あなたとネ / 鬼塚ムソウ / カガリ / GHOST / さんだる / シバテツロウ / 友田オレ / 伝書鳩 / 花ブービー / フランスピアノ / フランツ / プリズンクイズチャンネル / まんじゅう大帝国 / ミスター大冒険。 / 無尽蔵 / モシモシ / ランパンプス / ボーヨー / サンタモニカ / ヤーレンズ",
       "url": "https://tiget.net/events/534456",
-      "status": "開催予定",
+      "status": "終了",
       "source": "TIGET",
       "detail": "開場 15:50 / 開演 16:10",
       "management": "手動",
@@ -9257,7 +9257,7 @@
       "place": "ABCラジオ",
       "performers": "ヤーレンズ",
       "url": "https://radiko.jp/r_seasons/42603",
-      "status": "予定",
+      "status": "終了",
       "source": "Radiko、Youtubeもあり",
       "detail": "21:15～23:30",
       "management": "自動",
@@ -9280,7 +9280,7 @@
       "place": "日本テレビ",
       "performers": "ヤーレンズ",
       "url": "",
-      "status": "予定",
+      "status": "終了",
       "source": "公式",
       "detail": "11:55～13:55",
       "management": "手動",
@@ -9303,7 +9303,7 @@
       "place": "座・高円寺2",
       "performers": "ヤーレンズ / めぞん / TCクラクション / ひつじねいり / さすらいラビー / オッパショ石 / センチネル / インテイク / ジャンク / アルバカーキ / ドラマ☆麺",
       "url": "https://ticketdive.com/event/261125manzaihakurankai",
-      "status": "予定",
+      "status": "終了",
       "source": "TicketDive",
       "detail": "開場時刻 19:00 / 開演時刻 19:30",
       "management": "手動",
@@ -9326,7 +9326,7 @@
       "place": "HBC北海道放送",
       "performers": "ヤーレンズ",
       "url": "",
-      "status": "予定",
+      "status": "終了",
       "source": "公式",
       "detail": "11:55～13:55",
       "management": "手動",
@@ -9349,7 +9349,7 @@
       "place": "中京テレビ",
       "performers": "ヤーレンズ",
       "url": "",
-      "status": "予定",
+      "status": "終了",
       "source": "公式",
       "detail": "",
       "management": "手動",
@@ -9372,7 +9372,7 @@
       "place": "銀座ブロッサム 中央会館",
       "performers": "ナイツ/三四郎/ルシファー吉岡/モグライダー/きしたかの/かが屋/カナメストーン/ハギノリザードマン/ニッチェ/寺田寛明/ガクヅケ/フランツ/清水駿平/ドラマ☆麺/《ゲスト》ドンデコルテ（吉本興業）/ヤーレンズ（ケイダッシュステージ）/他",
       "url": "https://t.pia.jp/pia/event/event.do?eventCd=2637343",
-      "status": "予定",
+      "status": "終了",
       "source": "ぴあ",
       "detail": "16:30開場 17:00開演",
       "management": "手動",
@@ -9395,7 +9395,7 @@
       "place": "東京・なかのZERO 小ホール",
       "performers": "ヤーレンズ / イチゴ / カベポスター / キュウ / くらげ / スタミナパン / 大王 / TCクラクション / 豆鉄砲 / ネコニスズ / ミカボ / めぞん ほか",
       "url": "http://ticketdive.com/event/GAOMANZAI2026",
-      "status": "予定",
+      "status": "終了",
       "source": "TicketDive",
       "detail": "19:00開場 19:30開演 21:30終演",
       "management": "手動",
@@ -9418,7 +9418,7 @@
       "place": "テレビ東京",
       "performers": "ヤーレンズ、真空ジェシカ",
       "url": "https://tver.jp/series/sryhlrcydxb",
-      "status": "予定",
+      "status": "終了",
       "source": "Tverあり",
       "detail": "25:30～26:00",
       "management": "手動",
@@ -9441,7 +9441,7 @@
       "place": "渋谷La.mama",
       "performers": "MC：渡辺正行 / 小沢一敬（スピードワゴン）　ゲスト：ヤーレンズ",
       "url": "https://l-tike.com/order/?gLcode=33623",
-      "status": "予定",
+      "status": "終了",
       "source": "O-チケ",
       "detail": "１ドリンク制、自由席。　",
       "management": "手動",
@@ -9464,7 +9464,7 @@
       "place": "Podcast",
       "performers": "ヤーレンズ",
       "url": "https://open.spotify.com/show/11ahQvh5b9pEdxBgBDpDWX",
-      "status": "予定",
+      "status": "終了",
       "source": "spotify",
       "detail": "配信",
       "management": "手動",
@@ -9487,7 +9487,7 @@
       "place": "NHKEテレ１東京",
       "performers": "【ゲスト】ヤーレンズ・どぶろっく",
       "url": "https://bangumi.org/tv_events/AmXQQIVAsAM?from=search",
-      "status": "予定",
+      "status": "終了",
       "source": "",
       "detail": "",
       "management": "手動",
@@ -9510,7 +9510,7 @@
       "place": "新宿ハイジアV-1",
       "performers": "イチゴ/ヤーレンズ/and more‼️",
       "url": "",
-      "status": "予定",
+      "status": "終了",
       "source": "TicketDive",
       "detail": "🎫前売料金　1,111円",
       "management": "手動",
@@ -9533,7 +9533,7 @@
       "place": "ニッポン放送",
       "performers": "ヤーレンズ",
       "url": "",
-      "status": "予定",
+      "status": "終了",
       "source": "公式",
       "detail": "月1回最終土曜日27:00～29:00",
       "management": "手動",
@@ -9556,7 +9556,7 @@
       "place": "日本福祉大学東海キャンパス\r\n",
       "performers": "ぱーてぃーちゃん・なかやまきんに君・ヤーレンズ",
       "url": "",
-      "status": "開催予定",
+      "status": "終了",
       "source": "X",
       "detail": "ヤーレンズは12時から",
       "management": "手動",
@@ -9579,7 +9579,7 @@
       "place": "新宿バティオス(東京都)",
       "performers": "青御膳 / 祝。エぺ / 増量と増量 / タルタル関数 / ドドん / 惹女香花 / ブリキカラス / ミラージュ / サノライブ / えりんぎ探偵 / フィーゴ / ゆむら / チェリーボンボン / 相性はいいよね / エマ / ハヤヲ / 相性はいいよね / ヤーレンズ",
       "url": "https://tiget.net/events/533466",
-      "status": "開催予定",
+      "status": "終了",
       "source": "TIGET",
       "detail": "開場 15:45 / 開演 16:00",
       "management": "手動",
@@ -9602,7 +9602,7 @@
       "place": "RKBラジオ",
       "performers": "ヤーレンズ",
       "url": "",
-      "status": "予定",
+      "status": "終了",
       "source": "公式",
       "detail": "",
       "management": "手動",
@@ -9625,7 +9625,7 @@
       "place": "銀座お笑いPLACE(東京都)",
       "performers": "ヤーレンズ / DITO /にゃんこスター/ぽんぽこ/ジャンク/",
       "url": "https://tiget.net/events/535917",
-      "status": "予定",
+      "status": "終了",
       "source": "TIGET",
       "detail": "",
       "management": "手動",
@@ -9648,7 +9648,7 @@
       "place": "ABCラジオ",
       "performers": "ヤーレンズ",
       "url": "https://radiko.jp/r_seasons/42603",
-      "status": "予定",
+      "status": "終了",
       "source": "Radiko、Youtubeもあり",
       "detail": "21:15～23:30",
       "management": "自動",
@@ -9847,6 +9847,29 @@
     {
       "id": 482,
       "date": "2026-12-04",
+      "startTime": "16:30",
+      "endTime": "17:00",
+      "openTime": "",
+      "title": "再放送：オハ！よ〜いどん　選　朝の会「お母さんに勝ちたい！」ゲスト：ヤーレンズ",
+      "category": "テレビ",
+      "place": "NHKEテレ１東京",
+      "performers": "【ゲスト】ヤーレンズ",
+      "url": "",
+      "status": "予定",
+      "source": "",
+      "detail": "",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": 483,
+      "date": "2026-12-04",
       "startTime": "不明",
       "endTime": "",
       "openTime": "",
@@ -9868,7 +9891,7 @@
       ]
     },
     {
-      "id": 484,
+      "id": 486,
       "date": "2026-12-06",
       "startTime": "10:45",
       "endTime": "",
@@ -9891,7 +9914,7 @@
       ]
     },
     {
-      "id": 483,
+      "id": 485,
       "date": "2026-12-06",
       "startTime": "14:15",
       "endTime": "",
@@ -9914,7 +9937,30 @@
       ]
     },
     {
-      "id": 485,
+      "id": 484,
+      "date": "2026-12-06",
+      "startTime": "17:00",
+      "endTime": "17:30",
+      "openTime": "",
+      "title": "笑点",
+      "category": "テレビ",
+      "place": "日本テレビ",
+      "performers": "ヤーレンズ",
+      "url": "",
+      "status": "予定",
+      "source": "公式",
+      "detail": "",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "公式",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": 487,
       "date": "2026-12-07",
       "startTime": "21:15",
       "endTime": "23:30",
@@ -9937,7 +9983,7 @@
       ]
     },
     {
-      "id": 486,
+      "id": 488,
       "date": "2026-12-10",
       "startTime": "25:30",
       "endTime": "26:00",
@@ -9960,7 +10006,7 @@
       ]
     },
     {
-      "id": 487,
+      "id": 489,
       "date": "2026-12-11",
       "startTime": "不明",
       "endTime": "",
@@ -9983,7 +10029,30 @@
       ]
     },
     {
-      "id": 488,
+      "id": 490,
+      "date": "2026-12-12",
+      "startTime": "不明",
+      "endTime": "",
+      "openTime": "",
+      "title": "清水エスパルス vs ヴィッセル神戸",
+      "category": "ライブ",
+      "place": "IAIスタジアム日本平",
+      "performers": "ヤーレンズ",
+      "url": "https://www.s-pulse.co.jp/news/detail/57658",
+      "status": "予定",
+      "source": "公式",
+      "detail": "",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "公式",
+          "url": "https://www.s-pulse.co.jp/news/detail/57658"
+        }
+      ]
+    },
+    {
+      "id": 491,
       "date": "2026-12-13",
       "startTime": "19:30",
       "endTime": "",
@@ -10006,7 +10075,7 @@
       ]
     },
     {
-      "id": 490,
+      "id": 493,
       "date": "2026-12-14",
       "startTime": "18:00",
       "endTime": "",
@@ -10029,7 +10098,7 @@
       ]
     },
     {
-      "id": 489,
+      "id": 492,
       "date": "2026-12-14",
       "startTime": "21:15",
       "endTime": "23:30",
@@ -10052,7 +10121,30 @@
       ]
     },
     {
-      "id": 492,
+      "id": 494,
+      "date": "2026-12-15",
+      "startTime": "19:40",
+      "endTime": "19:20",
+      "openTime": "21:10",
+      "title": "IRON SQUAD",
+      "category": "ライブ",
+      "place": "杉並公会堂小ホール (東京都)",
+      "performers": "ヤーレンズ/カラタチ/今夜も星が綺麗/無尽蔵/フランツ/ヤッホイ/ファイヤーサンダー/オフローズ/タワー/サツマカワRPG/小松海佑/永田敬介/惹女香花",
+      "url": "https://livepocket.jp/e/rc5nq",
+      "status": "開催予定",
+      "source": "Livepocket",
+      "detail": "",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "Livepocket",
+          "url": "https://livepocket.jp/e/rc5nq"
+        }
+      ]
+    },
+    {
+      "id": 496,
       "date": "2026-12-17",
       "startTime": "8:30",
       "endTime": "11:00",
@@ -10075,7 +10167,7 @@
       ]
     },
     {
-      "id": 491,
+      "id": 495,
       "date": "2026-12-17",
       "startTime": "25:30",
       "endTime": "26:00",
@@ -10098,7 +10190,7 @@
       ]
     },
     {
-      "id": 493,
+      "id": 497,
       "date": "2026-12-18",
       "startTime": "不明",
       "endTime": "",
@@ -10121,7 +10213,7 @@
       ]
     },
     {
-      "id": 494,
+      "id": 498,
       "date": "2026-12-19",
       "startTime": "15:30",
       "endTime": "17:00",
@@ -10144,7 +10236,7 @@
       ]
     },
     {
-      "id": 495,
+      "id": 499,
       "date": "2026-12-20",
       "startTime": "16:30",
       "endTime": "",
@@ -10167,7 +10259,7 @@
       ]
     },
     {
-      "id": 496,
+      "id": 500,
       "date": "2026-12-21",
       "startTime": "21:15",
       "endTime": "23:30",
@@ -10190,7 +10282,7 @@
       ]
     },
     {
-      "id": 497,
+      "id": 501,
       "date": "2026-12-24",
       "startTime": "25:30",
       "endTime": "26:00",
@@ -10213,7 +10305,7 @@
       ]
     },
     {
-      "id": 498,
+      "id": 502,
       "date": "2026-12-25",
       "startTime": "不明",
       "endTime": "",
@@ -10236,7 +10328,7 @@
       ]
     },
     {
-      "id": 499,
+      "id": 503,
       "date": "2026-12-26",
       "startTime": "27:00",
       "endTime": "29:00",
@@ -10259,7 +10351,7 @@
       ]
     },
     {
-      "id": 500,
+      "id": 504,
       "date": "2026-12-28",
       "startTime": "21:15",
       "endTime": "23:30",
@@ -10282,7 +10374,30 @@
       ]
     },
     {
-      "id": 501,
+      "id": 505,
+      "date": "2026-12-29",
+      "startTime": "19:00",
+      "endTime": "",
+      "openTime": "",
+      "title": "ヤーレンズと太福の演芸会",
+      "category": "ライブ",
+      "place": "浅草フランス座演芸場 東洋館 (東京都)",
+      "performers": "ヤーレンズ、玉川太福、春風亭昇々、ラブレターズ",
+      "url": "",
+      "status": "予定",
+      "source": "",
+      "detail": "開場時間18:30終演時間20:45",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": 506,
       "date": "2027-01-08",
       "startTime": "19:00",
       "endTime": "",
@@ -10305,7 +10420,7 @@
       ]
     },
     {
-      "id": 502,
+      "id": 507,
       "date": "2027-01-22",
       "startTime": "19:00",
       "endTime": "20:30",
@@ -10328,7 +10443,7 @@
       ]
     },
     {
-      "id": 503,
+      "id": 508,
       "date": "2027-01-31",
       "startTime": "14:00",
       "endTime": "20:00",
@@ -10351,7 +10466,7 @@
       ]
     },
     {
-      "id": 504,
+      "id": 509,
       "date": "2027-03-07",
       "startTime": "16:00",
       "endTime": "",
@@ -10372,11 +10487,57 @@
           "url": "https://event.1242.com/events/yarlens_budokan/"
         }
       ]
+    },
+    {
+      "id": 511,
+      "date": "2027-04-10",
+      "startTime": "13:00",
+      "endTime": "",
+      "openTime": "12:30",
+      "title": "ケイダッシュステージお笑い珍道中 宮城編 1部",
+      "category": "ライブ",
+      "place": "多賀城市文化センター小ホール (宮城県)",
+      "performers": "トム・ブラウン、クロコップ、ヤーレンズ、サツマカワRPG",
+      "url": "https://livepocket.jp/e/xyzj7",
+      "status": "予定",
+      "source": "Livepocket",
+      "detail": "",
+      "management": "手動",
+      "featured": true,
+      "sources": [
+        {
+          "source": "Livepocket",
+          "url": "https://livepocket.jp/e/xyzj7"
+        }
+      ]
+    },
+    {
+      "id": 510,
+      "date": "2027-04-10",
+      "startTime": "16:30",
+      "endTime": "",
+      "openTime": "16:00",
+      "title": "ケイダッシュステージお笑い珍道中 宮城編 2部",
+      "category": "ライブ",
+      "place": "多賀城市文化センター小ホール (宮城県)",
+      "performers": "トム・ブラウン、クロコップ、ヤーレンズ、サツマカワRPG",
+      "url": "https://livepocket.jp/e/78jaj",
+      "status": "予定",
+      "source": "Livepocket",
+      "detail": "",
+      "management": "手動",
+      "featured": true,
+      "sources": [
+        {
+          "source": "Livepocket",
+          "url": "https://livepocket.jp/e/78jaj"
+        }
+      ]
     }
   ],
   "featuredEvents": [
     {
-      "id": 504,
+      "id": 509,
       "date": "2027-03-07",
       "startTime": "16:00",
       "endTime": "",
@@ -10389,6 +10550,40 @@
       "status": "予定",
       "source": "公式",
       "detail": "開場15:00／開演16:00",
+      "management": "手動",
+      "featured": true
+    },
+    {
+      "id": 511,
+      "date": "2027-04-10",
+      "startTime": "13:00",
+      "endTime": "",
+      "openTime": "12:30",
+      "title": "ケイダッシュステージお笑い珍道中 宮城編 1部",
+      "category": "ライブ",
+      "place": "多賀城市文化センター小ホール (宮城県)",
+      "performers": "トム・ブラウン、クロコップ、ヤーレンズ、サツマカワRPG",
+      "url": "https://livepocket.jp/e/xyzj7",
+      "status": "予定",
+      "source": "Livepocket",
+      "detail": "",
+      "management": "手動",
+      "featured": true
+    },
+    {
+      "id": 510,
+      "date": "2027-04-10",
+      "startTime": "16:30",
+      "endTime": "",
+      "openTime": "16:00",
+      "title": "ケイダッシュステージお笑い珍道中 宮城編 2部",
+      "category": "ライブ",
+      "place": "多賀城市文化センター小ホール (宮城県)",
+      "performers": "トム・ブラウン、クロコップ、ヤーレンズ、サツマカワRPG",
+      "url": "https://livepocket.jp/e/78jaj",
+      "status": "予定",
+      "source": "Livepocket",
+      "detail": "",
       "management": "手動",
       "featured": true
     }
