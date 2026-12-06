@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-06T02:51:35.225Z",
+  "lastUpdate": "2026-12-06T03:07:40.410Z",
   "from": "2025-12-06",
   "to": "2027-12-06",
   "events": [
@@ -10291,29 +10291,29 @@
       "category": "ライブ",
       "place": "渋谷ばぐちかあ",
       "performers": "三日月マンハッタン、キャメル　ゲスト：ヤーレンズ",
-      "url": "",
+      "url": "https://shochikugeino.zaiko.io/ja/e/crescent-manhattan-camel-tournament",
       "status": "予定",
-      "source": "X",
+      "source": "ZAIKO",
       "detail": "",
       "management": "手動",
       "featured": false,
       "sources": [
         {
-          "source": "X",
-          "url": ""
+          "source": "ZAIKO",
+          "url": "https://shochikugeino.zaiko.io/ja/e/crescent-manhattan-camel-tournament"
         }
       ]
     },
     {
       "id": 502,
       "date": "2026-12-20",
-      "startTime": "16:30",
+      "startTime": "18:30",
       "endTime": "",
       "openTime": "",
       "title": "M-1グランプリ2026 決勝",
       "category": "ライブ",
       "place": "テレビ朝日",
-      "performers": "ヤーレンズ予定！",
+      "performers": "真空ジェシカ/ヤーレンズ/豪快キャプテン/しんみ/ダンビラムーチョ/ミキ/ジョックロック/空前メテオ/アインシュタイン/",
       "url": "",
       "status": "予定",
       "source": "FANY",
@@ -10421,6 +10421,29 @@
     },
     {
       "id": 507,
+      "date": "2026-12-27",
+      "startTime": "10:30",
+      "endTime": "",
+      "openTime": "",
+      "title": "M-1グランプリ2026アナザーストーリー",
+      "category": "ライブ",
+      "place": "テレビ朝日",
+      "performers": "いろいろ",
+      "url": "https://x.com/M1GRANDPRIX/status/2129153815660347754",
+      "status": "予定",
+      "source": "X",
+      "detail": "",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "X",
+          "url": "https://x.com/M1GRANDPRIX/status/2129153815660347754"
+        }
+      ]
+    },
+    {
+      "id": 508,
       "date": "2026-12-28",
       "startTime": "21:15",
       "endTime": "23:30",
@@ -10443,7 +10466,7 @@
       ]
     },
     {
-      "id": 508,
+      "id": 509,
       "date": "2026-12-29",
       "startTime": "19:00",
       "endTime": "",
@@ -10466,7 +10489,7 @@
       ]
     },
     {
-      "id": 509,
+      "id": 510,
       "date": "2027-01-08",
       "startTime": "19:00",
       "endTime": "",
@@ -10489,7 +10512,7 @@
       ]
     },
     {
-      "id": 510,
+      "id": 511,
       "date": "2027-01-22",
       "startTime": "19:00",
       "endTime": "20:30",
@@ -10512,7 +10535,7 @@
       ]
     },
     {
-      "id": 511,
+      "id": 512,
       "date": "2027-01-31",
       "startTime": "14:00",
       "endTime": "20:00",
@@ -10535,7 +10558,7 @@
       ]
     },
     {
-      "id": 512,
+      "id": 513,
       "date": "2027-03-07",
       "startTime": "16:00",
       "endTime": "",
@@ -10558,7 +10581,7 @@
       ]
     },
     {
-      "id": 514,
+      "id": 515,
       "date": "2027-04-10",
       "startTime": "13:00",
       "endTime": "",
@@ -10581,7 +10604,7 @@
       ]
     },
     {
-      "id": 513,
+      "id": 514,
       "date": "2027-04-10",
       "startTime": "16:30",
       "endTime": "",
@@ -10606,7 +10629,7 @@
   ],
   "featuredEvents": [
     {
-      "id": 512,
+      "id": 513,
       "date": "2027-03-07",
       "startTime": "16:00",
       "endTime": "",
@@ -10623,7 +10646,7 @@
       "featured": true
     },
     {
-      "id": 514,
+      "id": 515,
       "date": "2027-04-10",
       "startTime": "13:00",
       "endTime": "",
@@ -10640,7 +10663,7 @@
       "featured": true
     },
     {
-      "id": 513,
+      "id": 514,
       "date": "2027-04-10",
       "startTime": "16:30",
       "endTime": "",
