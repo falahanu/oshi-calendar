@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-06T03:07:40.410Z",
+  "lastUpdate": "2026-12-06T03:27:57.028Z",
   "from": "2025-12-06",
   "to": "2027-12-06",
   "events": [
@@ -10466,7 +10466,7 @@
       ]
     },
     {
-      "id": 509,
+      "id": 510,
       "date": "2026-12-29",
       "startTime": "19:00",
       "endTime": "",
@@ -10475,21 +10475,25 @@
       "category": "ライブ",
       "place": "浅草フランス座演芸場 東洋館 (東京都)",
       "performers": "ヤーレンズ、玉川太福、春風亭昇々、ラブレターズ",
-      "url": "",
+      "url": "https://livepocket.jp/e/akesq",
       "status": "予定",
-      "source": "",
+      "source": "Livepocket",
       "detail": "開場時間18:30終演時間20:45",
       "management": "手動",
       "featured": false,
       "sources": [
         {
-          "source": "",
-          "url": ""
+          "source": "Livepocket",
+          "url": "https://livepocket.jp/e/akesq"
+        },
+        {
+          "source": "ぴあ",
+          "url": "https://t.pia.jp/pia/event/event.do?eventCd=2646230"
         }
       ]
     },
     {
-      "id": 510,
+      "id": 511,
       "date": "2027-01-08",
       "startTime": "19:00",
       "endTime": "",
@@ -10512,7 +10516,7 @@
       ]
     },
     {
-      "id": 511,
+      "id": 512,
       "date": "2027-01-22",
       "startTime": "19:00",
       "endTime": "20:30",
@@ -10535,7 +10539,7 @@
       ]
     },
     {
-      "id": 512,
+      "id": 513,
       "date": "2027-01-31",
       "startTime": "14:00",
       "endTime": "20:00",
@@ -10558,7 +10562,7 @@
       ]
     },
     {
-      "id": 513,
+      "id": 514,
       "date": "2027-03-07",
       "startTime": "16:00",
       "endTime": "",
@@ -10581,7 +10585,7 @@
       ]
     },
     {
-      "id": 515,
+      "id": 516,
       "date": "2027-04-10",
       "startTime": "13:00",
       "endTime": "",
@@ -10604,7 +10608,7 @@
       ]
     },
     {
-      "id": 514,
+      "id": 515,
       "date": "2027-04-10",
       "startTime": "16:30",
       "endTime": "",
@@ -10629,7 +10633,7 @@
   ],
   "featuredEvents": [
     {
-      "id": 513,
+      "id": 514,
       "date": "2027-03-07",
       "startTime": "16:00",
       "endTime": "",
@@ -10646,7 +10650,7 @@
       "featured": true
     },
     {
-      "id": 515,
+      "id": 516,
       "date": "2027-04-10",
       "startTime": "13:00",
       "endTime": "",
@@ -10663,7 +10667,7 @@
       "featured": true
     },
     {
-      "id": 514,
+      "id": 515,
       "date": "2027-04-10",
       "startTime": "16:30",
       "endTime": "",
