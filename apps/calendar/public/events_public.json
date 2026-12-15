@@ -1,31 +1,8 @@
 {
-  "lastUpdate": "2026-12-10T11:54:13.774Z",
-  "from": "2025-12-10",
-  "to": "2027-12-10",
+  "lastUpdate": "2026-12-15T12:29:16.559Z",
+  "from": "2025-12-15",
+  "to": "2027-12-15",
   "events": [
-    {
-      "id": 24,
-      "date": "2025-12-12",
-      "startTime": "19:30",
-      "endTime": "",
-      "openTime": "",
-      "title": "タイタンライブ",
-      "category": "ライブ",
-      "place": "時事通信ホール",
-      "performers": "爆笑問題、ウエストランド、キュウ、シティホテル3号室、ネコニスズ、脳みそ夫、まんじゅう大帝国、春とヒコーキ、須藤ジム、バターヤング、ヤーレンズ、ファイヤーサンダー、ラバーガール、青色1号、ひつじねいり、BOOMER＆プリンプリン",
-      "url": "https://www.titan-net.co.jp/e20251010",
-      "status": "終了",
-      "source": "主催者",
-      "detail": "開場19:00／開演19:30／ヤーレンズはゲスト出演",
-      "management": "手動",
-      "featured": false,
-      "sources": [
-        {
-          "source": "主催者",
-          "url": "https://www.titan-net.co.jp/e20251010"
-        }
-      ]
-    },
     {
       "id": 25,
       "date": "2025-12-25",
@@ -10039,7 +10016,7 @@
       "place": "テレビ東京",
       "performers": "ヤーレンズ、真空ジェシカ",
       "url": "https://tver.jp/series/sryhlrcydxb",
-      "status": "予定",
+      "status": "終了",
       "source": "Tverあり",
       "detail": "25:30～26:00",
       "management": "手動",
@@ -10062,7 +10039,7 @@
       "place": "TOKYO　MX",
       "performers": "青井実/ミッツ・マングローブ/中尾ミエ/ヤーレンズ",
       "url": "",
-      "status": "予定",
+      "status": "終了",
       "source": "JCOM",
       "detail": "",
       "management": "手動",
@@ -10085,7 +10062,7 @@
       "place": "池袋ムーブメントスタジオ(東京都)",
       "performers": "阿部直也 / 心愛 / うえし / おミルク / ヴェルナー / ガングリオン / どくさいスイッチ企画 / ヤーレンズ",
       "url": "https://tiget.net/events/534399",
-      "status": "予定",
+      "status": "終了",
       "source": "TIGET",
       "detail": "開場 19:15 / 開演 19:30",
       "management": "手動",
@@ -10108,7 +10085,7 @@
       "place": "Podcast",
       "performers": "ヤーレンズ",
       "url": "https://open.spotify.com/show/11ahQvh5b9pEdxBgBDpDWX",
-      "status": "予定",
+      "status": "終了",
       "source": "spotify",
       "detail": "配信",
       "management": "手動",
@@ -10131,7 +10108,7 @@
       "place": "IAIスタジアム日本平",
       "performers": "ヤーレンズ",
       "url": "https://www.s-pulse.co.jp/news/detail/57658",
-      "status": "予定",
+      "status": "終了",
       "source": "公式",
       "detail": "",
       "management": "手動",
@@ -10154,7 +10131,7 @@
       "place": "野方区民ホール(東京都)",
       "performers": "鬼塚ムソウ / ガクヅケ / 足腰げんき教室 / おおぞらモード / オッパショ石 / オフローズ / 金の国 / サノライブ / スタミナパン / タワー / 永田敬介 / ネコニスズ / 破壊ありがとう / ファイヤーサンダー / フランツ / 豆鉄砲 / 百恵 / ヤッホイ / リバーマン / ひつじねいり / しんみ / ちゃんぴおんず / ヤーレンズ",
       "url": "https://tiget.net/events/542751",
-      "status": "開催予定",
+      "status": "終了",
       "source": "TIGET",
       "detail": "開場 19:00 / 開演 19:20",
       "management": "手動",
@@ -10167,7 +10144,7 @@
       ]
     },
     {
-      "id": 498,
+      "id": 499,
       "date": "2026-12-13",
       "startTime": "11:00",
       "endTime": "11:30",
@@ -10186,6 +10163,29 @@
         {
           "source": "公式",
           "url": ""
+        }
+      ]
+    },
+    {
+      "id": 498,
+      "date": "2026-12-13",
+      "startTime": "16:30",
+      "endTime": "",
+      "openTime": "16:15",
+      "title": "事後メモ：おるぁ！vol.9",
+      "category": "ライブ",
+      "place": "新宿バッシュ!!(東京都)",
+      "performers": "アルバカーキ / インテイク / キュウ / グリーンランプ / 太鵬 / ネコニスズ / ミカボ / レシートズ / オッパショ石 / ポテトカレッジ",
+      "url": "https://tiget.net/events/541102",
+      "status": "開催予定",
+      "source": "TIGET",
+      "detail": "開場 16:15 / 開演 16:30",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "TIGET",
+          "url": "https://tiget.net/events/541102"
         }
       ]
     },
@@ -10213,7 +10213,7 @@
       ]
     },
     {
-      "id": 500,
+      "id": 501,
       "date": "2026-12-14",
       "startTime": "18:00",
       "endTime": "",
@@ -10236,7 +10236,7 @@
       ]
     },
     {
-      "id": 499,
+      "id": 500,
       "date": "2026-12-14",
       "startTime": "21:15",
       "endTime": "23:30",
@@ -10259,7 +10259,7 @@
       ]
     },
     {
-      "id": 503,
+      "id": 504,
       "date": "2026-12-15",
       "startTime": "19:40",
       "endTime": "19:20",
@@ -10282,7 +10282,7 @@
       ]
     },
     {
-      "id": 502,
+      "id": 503,
       "date": "2026-12-15",
       "startTime": "20:30",
       "endTime": "",
@@ -10305,7 +10305,7 @@
       ]
     },
     {
-      "id": 501,
+      "id": 502,
       "date": "2026-12-15",
       "startTime": "25:39",
       "endTime": "",
@@ -10328,7 +10328,7 @@
       ]
     },
     {
-      "id": 505,
+      "id": 506,
       "date": "2026-12-16",
       "startTime": "11:55",
       "endTime": "13:55",
@@ -10351,7 +10351,7 @@
       ]
     },
     {
-      "id": 504,
+      "id": 505,
       "date": "2026-12-16",
       "startTime": "19:30",
       "endTime": "21:00",
@@ -10362,19 +10362,19 @@
       "performers": "ネコニスズ/4000/ひつじねいり/スタミナパン/キュウ/クズレルズ/破壊ありがとう/ちゃんぴおんず/ヤーレンズ",
       "url": "https://livepocket.jp/e/vivipro13",
       "status": "開催予定",
-      "source": "TIGET",
+      "source": "Livepocket",
       "detail": "",
       "management": "手動",
       "featured": false,
       "sources": [
         {
-          "source": "TIGET",
+          "source": "Livepocket",
           "url": "https://livepocket.jp/e/vivipro13"
         }
       ]
     },
     {
-      "id": 508,
+      "id": 509,
       "date": "2026-12-17",
       "startTime": "8:30",
       "endTime": "11:00",
@@ -10397,7 +10397,7 @@
       ]
     },
     {
-      "id": 507,
+      "id": 508,
       "date": "2026-12-17",
       "startTime": "19:00",
       "endTime": "",
@@ -10420,7 +10420,7 @@
       ]
     },
     {
-      "id": 506,
+      "id": 507,
       "date": "2026-12-17",
       "startTime": "25:30",
       "endTime": "26:00",
@@ -10443,7 +10443,7 @@
       ]
     },
     {
-      "id": 510,
+      "id": 511,
       "date": "2026-12-18",
       "startTime": "21:30",
       "endTime": "",
@@ -10466,7 +10466,7 @@
       ]
     },
     {
-      "id": 509,
+      "id": 510,
       "date": "2026-12-18",
       "startTime": "不明",
       "endTime": "",
@@ -10489,7 +10489,7 @@
       ]
     },
     {
-      "id": 511,
+      "id": 512,
       "date": "2026-12-19",
       "startTime": "15:30",
       "endTime": "17:00",
@@ -10512,13 +10512,13 @@
       ]
     },
     {
-      "id": 512,
+      "id": 515,
       "date": "2026-12-20",
       "startTime": "18:30",
       "endTime": "",
       "openTime": "",
       "title": "M-1グランプリ2026 決勝",
-      "category": "ライブ",
+      "category": "テレビ",
       "place": "テレビ朝日",
       "performers": "真空ジェシカ/ヤーレンズ/豪快キャプテン/しんみ/ダンビラムーチョ/ミキ/ジョックロック/空前メテオ/アインシュタイン/",
       "url": "",
@@ -10535,7 +10535,53 @@
       ]
     },
     {
+      "id": 514,
+      "date": "2026-12-20",
+      "startTime": "22:15",
+      "endTime": "",
+      "openTime": "",
+      "title": "M-1グランプリ2026 大反省会",
+      "category": "ライブ",
+      "place": "TELASA",
+      "performers": "いろいろ",
+      "url": "",
+      "status": "予定",
+      "source": "公式",
+      "detail": "",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "公式",
+          "url": ""
+        }
+      ]
+    },
+    {
       "id": 513,
+      "date": "2026-12-20",
+      "startTime": "24:00",
+      "endTime": "",
+      "openTime": "",
+      "title": "サントリー公式M-1打ち上げ",
+      "category": "ライブ",
+      "place": "Youtube",
+      "performers": "いろいろ",
+      "url": "",
+      "status": "予定",
+      "source": "公式",
+      "detail": "",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "公式",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": 516,
       "date": "2026-12-21",
       "startTime": "21:15",
       "endTime": "23:30",
@@ -10543,7 +10589,7 @@
       "title": "ツギハギ月曜日～ヤーレンズのダダダ団！～",
       "category": "ラジオ",
       "place": "ABCラジオ",
-      "performers": "ヤーレンズ",
+      "performers": "ヤーレンズ、モグライダー",
       "url": "https://radiko.jp/r_seasons/42603",
       "status": "予定",
       "source": "Radiko、Youtubeもあり",
@@ -10558,7 +10604,30 @@
       ]
     },
     {
-      "id": 514,
+      "id": 518,
+      "date": "2026-12-24",
+      "startTime": "8:00",
+      "endTime": "10:30",
+      "openTime": "7:30",
+      "title": "新春!お笑い名人寄席",
+      "category": "ライブ",
+      "place": "浅草東洋館",
+      "performers": "【司会】東貴博 中根舞美（テレビ東京アナウンサー） 【出演芸人】（50音順) ウエストランド、おぼん・こぼん、カナメストーン、 キンタロー。、こたけ正義感、サンドウィッチマン、ちゃんぴおんず、 TCクラクション、テツandトモ、東京ホテイソン、TOKYO COOL、どぶろっく、 ナイツ、錦鯉、春とヒコーキ、爆笑問題、はなわ、ぱーてぃーちゃん、 ヤーレンズ、ヤッホイ、ラパルフェ、ラブレターズ、ロケット団 ◆コラボ企画◆ マギー司郎、桂小すみ、遠峰あこ ほか",
+      "url": "https://www.ticketpay.jp/booking/?event_id=65850#",
+      "status": "予定",
+      "source": "X",
+      "detail": "",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "X",
+          "url": "https://www.ticketpay.jp/booking/?event_id=65850#"
+        }
+      ]
+    },
+    {
+      "id": 517,
       "date": "2026-12-24",
       "startTime": "25:30",
       "endTime": "26:00",
@@ -10581,7 +10650,7 @@
       ]
     },
     {
-      "id": 516,
+      "id": 520,
       "date": "2026-12-25",
       "startTime": "8:30",
       "endTime": "11:00",
@@ -10604,7 +10673,7 @@
       ]
     },
     {
-      "id": 515,
+      "id": 519,
       "date": "2026-12-25",
       "startTime": "不明",
       "endTime": "",
@@ -10627,7 +10696,7 @@
       ]
     },
     {
-      "id": 517,
+      "id": 521,
       "date": "2026-12-26",
       "startTime": "27:00",
       "endTime": "29:00",
@@ -10650,7 +10719,7 @@
       ]
     },
     {
-      "id": 518,
+      "id": 522,
       "date": "2026-12-27",
       "startTime": "10:30",
       "endTime": "",
@@ -10673,7 +10742,7 @@
       ]
     },
     {
-      "id": 520,
+      "id": 524,
       "date": "2026-12-28",
       "startTime": "19:00",
       "endTime": "",
@@ -10696,7 +10765,7 @@
       ]
     },
     {
-      "id": 519,
+      "id": 523,
       "date": "2026-12-28",
       "startTime": "21:15",
       "endTime": "23:30",
@@ -10719,7 +10788,7 @@
       ]
     },
     {
-      "id": 522,
+      "id": 526,
       "date": "2026-12-29",
       "startTime": "19:00",
       "endTime": "18:30",
@@ -10746,7 +10815,30 @@
       ]
     },
     {
-      "id": 523,
+      "id": 527,
+      "date": "2027-01-02",
+      "startTime": "15:00",
+      "endTime": "",
+      "openTime": "16:54",
+      "title": "新春!お笑い名人寄席",
+      "category": "テレビ",
+      "place": "テレビ東京",
+      "performers": "【司会】東貴博 中根舞美（テレビ東京アナウンサー） 【出演芸人】（50音順) ウエストランド、おぼん・こぼん、カナメストーン、 キンタロー。、こたけ正義感、サンドウィッチマン、ちゃんぴおんず、 TCクラクション、テツandトモ、東京ホテイソン、TOKYO COOL、どぶろっく、 ナイツ、錦鯉、春とヒコーキ、爆笑問題、はなわ、ぱーてぃーちゃん、 ヤーレンズ、ヤッホイ、ラパルフェ、ラブレターズ、ロケット団 ◆コラボ企画◆ マギー司郎、桂小すみ、遠峰あこ ほか",
+      "url": "",
+      "status": "予定",
+      "source": "X",
+      "detail": "",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "X",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": 528,
       "date": "2027-01-08",
       "startTime": "19:00",
       "endTime": "",
@@ -10769,7 +10861,30 @@
       ]
     },
     {
-      "id": 524,
+      "id": 529,
+      "date": "2027-01-16",
+      "startTime": "14:00",
+      "endTime": "",
+      "openTime": "13:00",
+      "title": "カラタチ最果てフェス２０２７冬 1部",
+      "category": "ライブ",
+      "place": "北沢タウンホール",
+      "performers": "カラタチ、ゲスト：ヤーレンズ",
+      "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2641642&rlsCd=001",
+      "status": "予定",
+      "source": "ぴあ",
+      "detail": "",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "ぴあ",
+          "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2641642&rlsCd=001"
+        }
+      ]
+    },
+    {
+      "id": 530,
       "date": "2027-01-22",
       "startTime": "19:00",
       "endTime": "20:30",
@@ -10792,7 +10907,7 @@
       ]
     },
     {
-      "id": 525,
+      "id": 531,
       "date": "2027-01-31",
       "startTime": "14:00",
       "endTime": "20:00",
@@ -10815,7 +10930,7 @@
       ]
     },
     {
-      "id": 526,
+      "id": 532,
       "date": "2027-03-07",
       "startTime": "16:00",
       "endTime": "",
@@ -10824,7 +10939,7 @@
       "category": "ライブ",
       "place": "日本武道館",
       "performers": "ヤーレンズ",
-      "url": "https://event.1242.com/events/yarlens_budokan/",
+      "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2671774",
       "status": "予定",
       "source": "公式",
       "detail": "開場15:00／開演16:00",
@@ -10833,12 +10948,12 @@
       "sources": [
         {
           "source": "公式",
-          "url": "https://event.1242.com/events/yarlens_budokan/"
+          "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2671774"
         }
       ]
     },
     {
-      "id": 528,
+      "id": 534,
       "date": "2027-04-10",
       "startTime": "13:00",
       "endTime": "",
@@ -10861,7 +10976,7 @@
       ]
     },
     {
-      "id": 527,
+      "id": 533,
       "date": "2027-04-10",
       "startTime": "16:30",
       "endTime": "",
@@ -10886,7 +11001,7 @@
   ],
   "featuredEvents": [
     {
-      "id": 526,
+      "id": 532,
       "date": "2027-03-07",
       "startTime": "16:00",
       "endTime": "",
@@ -10895,7 +11010,7 @@
       "category": "ライブ",
       "place": "日本武道館",
       "performers": "ヤーレンズ",
-      "url": "https://event.1242.com/events/yarlens_budokan/",
+      "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2671774",
       "status": "予定",
       "source": "公式",
       "detail": "開場15:00／開演16:00",
@@ -10903,7 +11018,7 @@
       "featured": true
     },
     {
-      "id": 528,
+      "id": 534,
       "date": "2027-04-10",
       "startTime": "13:00",
       "endTime": "",
@@ -10920,7 +11035,7 @@
       "featured": true
     },
     {
-      "id": 527,
+      "id": 533,
       "date": "2027-04-10",
       "startTime": "16:30",
       "endTime": "",
