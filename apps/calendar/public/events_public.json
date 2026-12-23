@@ -1,7 +1,7 @@
 {
-  "lastUpdate": "2026-12-21T11:58:21.082Z",
-  "from": "2025-12-21",
-  "to": "2027-12-21",
+  "lastUpdate": "2026-12-23T11:40:32.241Z",
+  "from": "2025-12-23",
+  "to": "2027-12-23",
   "events": [
     {
       "id": 25,
@@ -10627,6 +10627,29 @@
       ]
     },
     {
+      "id": 518,
+      "date": "2026-12-23",
+      "startTime": "25:00",
+      "endTime": "27:00",
+      "openTime": "",
+      "title": "JUNK山里亮太の不毛な議論",
+      "category": "ラジオ",
+      "place": "TBSラジオ",
+      "performers": "山里亮太、ヤーレンズ",
+      "url": "",
+      "status": "予定",
+      "source": "公式",
+      "detail": "",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "公式",
+          "url": ""
+        }
+      ]
+    },
+    {
       "id": 520,
       "date": "2026-12-24",
       "startTime": "8:00",
@@ -10655,10 +10678,10 @@
       "startTime": "25:30",
       "endTime": "26:00",
       "openTime": "",
-      "title": "真空レンズ仮",
+      "title": "真空レンズ【M-1グランプリ2026最速振り返り!!実際どうだった?MC本音トークSP】",
       "category": "テレビ",
       "place": "テレビ東京",
-      "performers": "ヤーレンズ、真空ジェシカ",
+      "performers": "ヤーレンズ、真空ジェシカ、アキナ",
       "url": "https://tver.jp/series/sryhlrcydxb",
       "status": "予定",
       "source": "Tverあり",
@@ -10765,33 +10788,10 @@
       ]
     },
     {
-      "id": 525,
-      "date": "2026-12-27",
-      "startTime": "2:25",
-      "endTime": "3:20",
-      "openTime": "",
-      "title": "テツａｎｄトモ 終わらない“なんでだろう”の秘密",
-      "category": "テレビ",
-      "place": "四国放送",
-      "performers": "ヤーレンズ",
-      "url": "https://www.kdashstage.jp/news/legacy-kdashstage-1872/",
-      "status": "予定",
-      "source": "公式",
-      "detail": "26:25～27:20",
-      "management": "手動",
-      "featured": false,
-      "sources": [
-        {
-          "source": "公式",
-          "url": "https://www.kdashstage.jp/news/legacy-kdashstage-1872/"
-        }
-      ]
-    },
-    {
       "id": 526,
       "date": "2026-12-27",
-      "startTime": "10:30",
-      "endTime": "",
+      "startTime": "22:30",
+      "endTime": "23:30",
       "openTime": "",
       "title": "M-1グランプリ2026アナザーストーリー",
       "category": "ライブ",
@@ -10811,7 +10811,30 @@
       ]
     },
     {
-      "id": 528,
+      "id": 525,
+      "date": "2026-12-27",
+      "startTime": "26:25",
+      "endTime": "27:20",
+      "openTime": "",
+      "title": "テツａｎｄトモ 終わらない“なんでだろう”の秘密",
+      "category": "テレビ",
+      "place": "四国放送",
+      "performers": "ヤーレンズ",
+      "url": "https://www.kdashstage.jp/news/legacy-kdashstage-1872/",
+      "status": "予定",
+      "source": "公式",
+      "detail": "26:25～27:20",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "公式",
+          "url": "https://www.kdashstage.jp/news/legacy-kdashstage-1872/"
+        }
+      ]
+    },
+    {
+      "id": 529,
       "date": "2026-12-28",
       "startTime": "19:00",
       "endTime": "",
@@ -10834,7 +10857,7 @@
       ]
     },
     {
-      "id": 527,
+      "id": 528,
       "date": "2026-12-28",
       "startTime": "21:15",
       "endTime": "23:30",
@@ -10857,7 +10880,76 @@
       ]
     },
     {
-      "id": 530,
+      "id": 527,
+      "date": "2026-12-28",
+      "startTime": "26:45",
+      "endTime": "27:15",
+      "openTime": "",
+      "title": "1月2日よる10時〜は座王ダブルス新春SP ",
+      "category": "テレビ",
+      "place": "フジテレビ",
+      "performers": "いっぱい＋出井隼之介(ヤーレンズ)　",
+      "url": "",
+      "status": "予定",
+      "source": "Jcom番組表",
+      "detail": "",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "Jcom番組表",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": 533,
+      "date": "2026-12-29",
+      "startTime": "11:55",
+      "endTime": "14:05",
+      "openTime": "",
+      "title": "世界まる見え!年末SP▼豪華声優&人気芸人ナレーション！おマヌケ＆衝撃映像連発",
+      "category": "テレビ",
+      "place": "日本テレビ",
+      "performers": "ゲストナレーター：ヤーレンズ",
+      "url": "",
+      "status": "予定",
+      "source": "Jcom番組表",
+      "detail": "",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "Jcom番組表",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": 532,
+      "date": "2026-12-29",
+      "startTime": "14:30",
+      "endTime": "15:00",
+      "openTime": "",
+      "title": "サタブラ傑作選☆コーヒー大好きヤーレンズが北海道のカフェ巡り",
+      "category": "テレビ",
+      "place": "HBC(北海道放送)",
+      "performers": "【スタジオ】 吉村崇（平成ノブシコブシ）・滝谷美夢 【ゲスト】楢原真樹・出井隼之介（ヤーレンズ）",
+      "url": "",
+      "status": "予定",
+      "source": "Jcom番組表",
+      "detail": "",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "Jcom番組表",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": 531,
       "date": "2026-12-29",
       "startTime": "19:00",
       "endTime": "18:30",
@@ -10884,7 +10976,53 @@
       ]
     },
     {
-      "id": 531,
+      "id": 534,
+      "date": "2026-12-30",
+      "startTime": "8:30",
+      "endTime": "11:00",
+      "openTime": "",
+      "title": "パンサー向井の＃ふらっと",
+      "category": "ラジオ",
+      "place": "TBSラジオ",
+      "performers": "楢原真樹（ヤーレンズ）",
+      "url": "https://www.kdashstage.jp/news/legacy-kdashstage-112/",
+      "status": "予定",
+      "source": "公式",
+      "detail": "楢原単独出演",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "公式",
+          "url": "https://www.kdashstage.jp/news/legacy-kdashstage-112/"
+        }
+      ]
+    },
+    {
+      "id": 535,
+      "date": "2027-01-01",
+      "startTime": "7:00",
+      "endTime": "14:50",
+      "openTime": "",
+      "title": "新春！爆笑ヒットパレード2027",
+      "category": "テレビ",
+      "place": "フジテレビ",
+      "performers": "ヤーレンズ",
+      "url": "https://www.fujitv.co.jp/fujitv/news/20261339.html",
+      "status": "予定",
+      "source": "公式",
+      "detail": "ネタ出演",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "公式",
+          "url": "https://www.fujitv.co.jp/fujitv/news/20261339.html"
+        }
+      ]
+    },
+    {
+      "id": 538,
       "date": "2027-01-02",
       "startTime": "15:00",
       "endTime": "",
@@ -10907,7 +11045,30 @@
       ]
     },
     {
-      "id": 532,
+      "id": 537,
+      "date": "2027-01-02",
+      "startTime": "18:00",
+      "endTime": "",
+      "openTime": "17:45",
+      "title": "ヤーレンズお笑いライブ",
+      "category": "ライブ",
+      "place": "イオンモール浜松志都呂",
+      "performers": "ヤーレンズ",
+      "url": "",
+      "status": "予定",
+      "source": "X",
+      "detail": "各回抽選100名",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "X",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": 539,
       "date": "2027-01-03",
       "startTime": "13:00",
       "endTime": "",
@@ -10930,7 +11091,7 @@
       ]
     },
     {
-      "id": 533,
+      "id": 540,
       "date": "2027-01-08",
       "startTime": "19:00",
       "endTime": "",
@@ -10953,7 +11114,30 @@
       ]
     },
     {
-      "id": 534,
+      "id": 542,
+      "date": "2027-01-16",
+      "startTime": "11:30",
+      "endTime": "12:00",
+      "openTime": "",
+      "title": "ジンギス談! #371「カラタチ 後編」 ",
+      "category": "テレビ",
+      "place": "TBS",
+      "performers": "カラタチ、ゲスト：ヤーレンズ",
+      "url": "",
+      "status": "予定",
+      "source": "Jcom番組表",
+      "detail": "",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "Jcom番組表",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": 541,
       "date": "2027-01-16",
       "startTime": "14:00",
       "endTime": "",
@@ -10976,7 +11160,7 @@
       ]
     },
     {
-      "id": 535,
+      "id": 543,
       "date": "2027-01-20",
       "startTime": "19:00",
       "endTime": "",
@@ -10999,7 +11183,7 @@
       ]
     },
     {
-      "id": 536,
+      "id": 544,
       "date": "2027-01-22",
       "startTime": "19:00",
       "endTime": "20:30",
@@ -11022,7 +11206,7 @@
       ]
     },
     {
-      "id": 537,
+      "id": 545,
       "date": "2027-01-28",
       "startTime": "19:30",
       "endTime": "",
@@ -11045,7 +11229,7 @@
       ]
     },
     {
-      "id": 538,
+      "id": 546,
       "date": "2027-01-31",
       "startTime": "14:00",
       "endTime": "20:00",
@@ -11068,7 +11252,7 @@
       ]
     },
     {
-      "id": 539,
+      "id": 547,
       "date": "2027-03-07",
       "startTime": "16:00",
       "endTime": "",
@@ -11091,7 +11275,7 @@
       ]
     },
     {
-      "id": 541,
+      "id": 549,
       "date": "2027-04-10",
       "startTime": "13:00",
       "endTime": "",
@@ -11114,7 +11298,7 @@
       ]
     },
     {
-      "id": 540,
+      "id": 548,
       "date": "2027-04-10",
       "startTime": "16:30",
       "endTime": "",
@@ -11137,7 +11321,7 @@
       ]
     },
     {
-      "id": 543,
+      "id": 551,
       "date": "2027-04-18",
       "startTime": "11:30",
       "endTime": "",
@@ -11160,7 +11344,7 @@
       ]
     },
     {
-      "id": 542,
+      "id": 550,
       "date": "2027-04-18",
       "startTime": "15:00",
       "endTime": "",
@@ -11185,7 +11369,7 @@
   ],
   "featuredEvents": [
     {
-      "id": 539,
+      "id": 547,
       "date": "2027-03-07",
       "startTime": "16:00",
       "endTime": "",
@@ -11202,7 +11386,7 @@
       "featured": true
     },
     {
-      "id": 541,
+      "id": 549,
       "date": "2027-04-10",
       "startTime": "13:00",
       "endTime": "",
@@ -11219,7 +11403,7 @@
       "featured": true
     },
     {
-      "id": 540,
+      "id": 548,
       "date": "2027-04-10",
       "startTime": "16:30",
       "endTime": "",
