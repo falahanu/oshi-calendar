@@ -1,31 +1,8 @@
 {
-  "lastUpdate": "2026-12-23T11:40:32.241Z",
-  "from": "2025-12-23",
-  "to": "2027-12-23",
+  "lastUpdate": "2026-12-27T04:53:24.770Z",
+  "from": "2025-12-27",
+  "to": "2027-12-27",
   "events": [
-    {
-      "id": 25,
-      "date": "2025-12-25",
-      "startTime": "19:00",
-      "endTime": "",
-      "openTime": "",
-      "title": "ヤーレンズトークライブ",
-      "category": "ライブ",
-      "place": "新宿スパークル",
-      "performers": "ヤーレンズ",
-      "url": "https://www.kdashstage.jp/topic/archives/2039",
-      "status": "終了",
-      "source": "公式",
-      "detail": "開場18:45／開演19:00",
-      "management": "手動",
-      "featured": false,
-      "sources": [
-        {
-          "source": "公式",
-          "url": "https://www.kdashstage.jp/topic/archives/2039"
-        }
-      ]
-    },
     {
       "id": 27,
       "date": "2026-01-28",
@@ -10794,7 +10771,7 @@
       "endTime": "23:30",
       "openTime": "",
       "title": "M-1グランプリ2026アナザーストーリー",
-      "category": "ライブ",
+      "category": "テレビ",
       "place": "テレビ朝日",
       "performers": "いろいろ",
       "url": "https://x.com/M1GRANDPRIX/status/2129153815660347754",
@@ -11022,7 +10999,7 @@
       ]
     },
     {
-      "id": 538,
+      "id": 539,
       "date": "2027-01-02",
       "startTime": "15:00",
       "endTime": "",
@@ -11045,7 +11022,7 @@
       ]
     },
     {
-      "id": 537,
+      "id": 538,
       "date": "2027-01-02",
       "startTime": "18:00",
       "endTime": "",
@@ -11068,7 +11045,30 @@
       ]
     },
     {
-      "id": 539,
+      "id": 537,
+      "date": "2027-01-02",
+      "startTime": "18:25",
+      "endTime": "22:00",
+      "openTime": "",
+      "title": "爆笑レッドカーペット2027新春SP",
+      "category": "テレビ",
+      "place": "フジテレビ",
+      "performers": "ヤーレンズ",
+      "url": "https://www.kdashstage.jp/news/legacy-kdashstage-1872/",
+      "status": "予定",
+      "source": "公式",
+      "detail": "18:25～22:00",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "公式",
+          "url": "https://www.kdashstage.jp/news/legacy-kdashstage-1872/"
+        }
+      ]
+    },
+    {
+      "id": 540,
       "date": "2027-01-03",
       "startTime": "13:00",
       "endTime": "",
@@ -11091,7 +11091,7 @@
       ]
     },
     {
-      "id": 540,
+      "id": 541,
       "date": "2027-01-08",
       "startTime": "19:00",
       "endTime": "",
@@ -11114,7 +11114,7 @@
       ]
     },
     {
-      "id": 542,
+      "id": 543,
       "date": "2027-01-16",
       "startTime": "11:30",
       "endTime": "12:00",
@@ -11137,7 +11137,7 @@
       ]
     },
     {
-      "id": 541,
+      "id": 542,
       "date": "2027-01-16",
       "startTime": "14:00",
       "endTime": "",
@@ -11160,7 +11160,7 @@
       ]
     },
     {
-      "id": 543,
+      "id": 544,
       "date": "2027-01-20",
       "startTime": "19:00",
       "endTime": "",
@@ -11183,7 +11183,7 @@
       ]
     },
     {
-      "id": 544,
+      "id": 545,
       "date": "2027-01-22",
       "startTime": "19:00",
       "endTime": "20:30",
@@ -11206,7 +11206,7 @@
       ]
     },
     {
-      "id": 545,
+      "id": 546,
       "date": "2027-01-28",
       "startTime": "19:30",
       "endTime": "",
@@ -11229,7 +11229,7 @@
       ]
     },
     {
-      "id": 546,
+      "id": 547,
       "date": "2027-01-31",
       "startTime": "14:00",
       "endTime": "20:00",
@@ -11252,7 +11252,7 @@
       ]
     },
     {
-      "id": 547,
+      "id": 548,
       "date": "2027-03-07",
       "startTime": "16:00",
       "endTime": "",
@@ -11275,7 +11275,7 @@
       ]
     },
     {
-      "id": 549,
+      "id": 550,
       "date": "2027-04-10",
       "startTime": "13:00",
       "endTime": "",
@@ -11298,7 +11298,7 @@
       ]
     },
     {
-      "id": 548,
+      "id": 549,
       "date": "2027-04-10",
       "startTime": "16:30",
       "endTime": "",
@@ -11321,7 +11321,7 @@
       ]
     },
     {
-      "id": 551,
+      "id": 552,
       "date": "2027-04-18",
       "startTime": "11:30",
       "endTime": "",
@@ -11344,7 +11344,7 @@
       ]
     },
     {
-      "id": 550,
+      "id": 551,
       "date": "2027-04-18",
       "startTime": "15:00",
       "endTime": "",
@@ -11369,7 +11369,7 @@
   ],
   "featuredEvents": [
     {
-      "id": 547,
+      "id": 548,
       "date": "2027-03-07",
       "startTime": "16:00",
       "endTime": "",
@@ -11386,7 +11386,7 @@
       "featured": true
     },
     {
-      "id": 549,
+      "id": 550,
       "date": "2027-04-10",
       "startTime": "13:00",
       "endTime": "",
@@ -11403,7 +11403,7 @@
       "featured": true
     },
     {
-      "id": 548,
+      "id": 549,
       "date": "2027-04-10",
       "startTime": "16:30",
       "endTime": "",
