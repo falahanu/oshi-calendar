@@ -1,7 +1,7 @@
 {
-  "lastUpdate": "2026-12-27T04:53:24.770Z",
-  "from": "2025-12-27",
-  "to": "2027-12-27",
+  "lastUpdate": "2026-12-30T01:06:53.532Z",
+  "from": "2025-12-30",
+  "to": "2027-12-30",
   "events": [
     {
       "id": 27,
@@ -10929,8 +10929,8 @@
       "id": 531,
       "date": "2026-12-29",
       "startTime": "19:00",
-      "endTime": "18:30",
-      "openTime": "20:45",
+      "endTime": "20:45",
+      "openTime": "18:30",
       "title": "ヤーレンズと太福の演芸会",
       "category": "ライブ",
       "place": "浅草フランス座演芸場 東洋館 (東京都)",
@@ -10977,6 +10977,29 @@
     },
     {
       "id": 535,
+      "date": "2026-12-31",
+      "startTime": "8:30",
+      "endTime": "11:00",
+      "openTime": "",
+      "title": "パンサー向井の＃ふらっと［ヤーレンズの＃ふらっと］",
+      "category": "ラジオ",
+      "place": "TBSラジオ",
+      "performers": "ヤーレンズ",
+      "url": "https://www.youtube.com/playlist?list=PLJjnyXnmK57ZLKpwc6LarZYbAFTGpFguq",
+      "status": "予定",
+      "source": "Youtubeあり",
+      "detail": "隔週木曜日8:30～11:00",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "Youtubeあり",
+          "url": "https://www.youtube.com/playlist?list=PLJjnyXnmK57ZLKpwc6LarZYbAFTGpFguq"
+        }
+      ]
+    },
+    {
+      "id": 536,
       "date": "2027-01-01",
       "startTime": "7:00",
       "endTime": "14:50",
@@ -10999,7 +11022,7 @@
       ]
     },
     {
-      "id": 539,
+      "id": 540,
       "date": "2027-01-02",
       "startTime": "15:00",
       "endTime": "",
@@ -11022,7 +11045,7 @@
       ]
     },
     {
-      "id": 538,
+      "id": 539,
       "date": "2027-01-02",
       "startTime": "18:00",
       "endTime": "",
@@ -11045,7 +11068,7 @@
       ]
     },
     {
-      "id": 537,
+      "id": 538,
       "date": "2027-01-02",
       "startTime": "18:25",
       "endTime": "22:00",
@@ -11068,7 +11091,7 @@
       ]
     },
     {
-      "id": 540,
+      "id": 541,
       "date": "2027-01-03",
       "startTime": "13:00",
       "endTime": "",
@@ -11091,7 +11114,7 @@
       ]
     },
     {
-      "id": 541,
+      "id": 542,
       "date": "2027-01-08",
       "startTime": "19:00",
       "endTime": "",
@@ -11114,7 +11137,7 @@
       ]
     },
     {
-      "id": 543,
+      "id": 544,
       "date": "2027-01-16",
       "startTime": "11:30",
       "endTime": "12:00",
@@ -11137,7 +11160,7 @@
       ]
     },
     {
-      "id": 542,
+      "id": 543,
       "date": "2027-01-16",
       "startTime": "14:00",
       "endTime": "",
@@ -11160,7 +11183,7 @@
       ]
     },
     {
-      "id": 544,
+      "id": 545,
       "date": "2027-01-20",
       "startTime": "19:00",
       "endTime": "",
@@ -11183,7 +11206,7 @@
       ]
     },
     {
-      "id": 545,
+      "id": 546,
       "date": "2027-01-22",
       "startTime": "19:00",
       "endTime": "20:30",
@@ -11206,7 +11229,7 @@
       ]
     },
     {
-      "id": 546,
+      "id": 547,
       "date": "2027-01-28",
       "startTime": "19:30",
       "endTime": "",
@@ -11229,7 +11252,7 @@
       ]
     },
     {
-      "id": 547,
+      "id": 548,
       "date": "2027-01-31",
       "startTime": "14:00",
       "endTime": "20:00",
@@ -11252,7 +11275,30 @@
       ]
     },
     {
-      "id": 548,
+      "id": 549,
+      "date": "2027-02-06",
+      "startTime": "19:00",
+      "endTime": "",
+      "openTime": "",
+      "title": "ヤーレンズと太福の演芸会 in 新潟",
+      "category": "ライブ",
+      "place": "新潟県民ホール小ホール",
+      "performers": "ヤーレンズ、玉川太福",
+      "url": "",
+      "status": "予定",
+      "source": "Livepocket",
+      "detail": "前売4,500円、当日5,000円。新潟市中央区（会場名は掲載ページで確認できず）",
+      "management": "手動",
+      "featured": false,
+      "sources": [
+        {
+          "source": "Livepocket",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": 550,
       "date": "2027-03-07",
       "startTime": "16:00",
       "endTime": "",
@@ -11275,7 +11321,7 @@
       ]
     },
     {
-      "id": 550,
+      "id": 552,
       "date": "2027-04-10",
       "startTime": "13:00",
       "endTime": "",
@@ -11298,7 +11344,7 @@
       ]
     },
     {
-      "id": 549,
+      "id": 551,
       "date": "2027-04-10",
       "startTime": "16:30",
       "endTime": "",
@@ -11321,7 +11367,7 @@
       ]
     },
     {
-      "id": 552,
+      "id": 554,
       "date": "2027-04-18",
       "startTime": "11:30",
       "endTime": "",
@@ -11344,7 +11390,7 @@
       ]
     },
     {
-      "id": 551,
+      "id": 553,
       "date": "2027-04-18",
       "startTime": "15:00",
       "endTime": "",
@@ -11369,7 +11415,7 @@
   ],
   "featuredEvents": [
     {
-      "id": 548,
+      "id": 550,
       "date": "2027-03-07",
       "startTime": "16:00",
       "endTime": "",
@@ -11386,7 +11432,7 @@
       "featured": true
     },
     {
-      "id": 550,
+      "id": 552,
       "date": "2027-04-10",
       "startTime": "13:00",
       "endTime": "",
@@ -11403,7 +11449,7 @@
       "featured": true
     },
     {
-      "id": 549,
+      "id": 551,
       "date": "2027-04-10",
       "startTime": "16:30",
       "endTime": "",
